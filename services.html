@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan - PayoFoto!</title>
+    <link rel="stylesheet" href="bootstrap.min.css">   
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-maroon fixed-top">
+        <div class="container position-relative">
+            <a class="navbar-brand fw-bold navbar-brand-centered" href="home.html">PayoFoto!</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Tentang Kami</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Layanan & Produk</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5 pt-5">
+        <h2 class="text-center mb-5">Katalog Sewa</h2>
+        
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="aset foto/sony a7 mark iii.png" class="card-img-top" alt="Kamera">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Sony A7 Mark III</h5>
+                        <p class="card-text text-muted">Mirrorless Full Frame</p>
+                        <p class="fw-bold text-primary">Rp 250.000 / Hari</p>
+                        
+                        <button type="button" class="btn btn-outline-dark mt-auto" data-bs-toggle="modal" data-bs-target="#sewaModal">
+                            Sewa Sekarang
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="aset foto/canon eos r.png" class="card-img-top" alt="Kamera">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Canon EOS R</h5>
+                        <p class="card-text text-muted">Mirrorless with RF Mount</p>
+                        <p class="fw-bold text-primary">Rp 200.000 / Hari</p>
+                        <button type="button" class="btn btn-outline-dark mt-auto" data-bs-toggle="modal" data-bs-target="#sewaModal">
+                            Sewa Sekarang
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="aset foto/godox.png" class="card-img-top" alt="Lighting">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Godox SL60W</h5>
+                        <p class="card-text text-muted">Lighting Video Professional</p>
+                        <p class="fw-bold text-primary">Rp 75.000 / Hari</p>
+                        <button type="button" class="btn btn-outline-dark mt-auto" data-bs-toggle="modal" data-bs-target="#sewaModal">
+                            Sewa Sekarang
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+             <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="aset foto/Cuplikan layar 2025-12-11 111842.png" class="card-img-top" alt="Lensa">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Sony FE 85mm f/1.8</h5>
+                        <p class="card-text text-muted">Lensa Portrait</p>
+                        <p class="fw-bold text-primary">Rp 100.000 / Hari</p>
+                        <button type="button" class="btn btn-outline-dark mt-auto" data-bs-toggle="modal" data-bs-target="#sewaModal">
+                            Sewa Sekarang
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="sewaModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-maroon text-white">
+                    <h5 class="modal-title">Prosedur Sewa</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Anda akan diarahkan ke Halaman Kontak untuk mengisi data diri Anda.</p>
+                    <hr>
+                    <strong>Syarat & Ketentuan:</strong>
+                    <ul class="text-muted small mt-2">
+                        <li>Wajib meninggalkan E-KTP Asli / KTM Mahasiswa.</li>
+                        <li>Pembayaran lunas di awal (Prepaid).</li>
+                        <li>Keterlambatan pengembalian dikenakan denda Rp 20.000/jam.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                    <a href="contact.html" class="btn btn-primary" style="background-color: #800000; border: none;">Lanjut Sewa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p>&copy; 2025 PayoFoto! Company Profile.</p>
+    </footer>
+
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>

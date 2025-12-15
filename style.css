@@ -1,0 +1,49 @@
+/* 1. Kustomisasi Font (Properti 1) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.bg-maroon {
+    background-color: #800000 !important;
+    box-shadow: 0 2px 2px rgba(0,0,0,0.2); 
+}
+
+/* 2. Styling Hero Section (Properti 2 - Background Image & Overlay) */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://placehold.co/1920x1080/222/white?text=Temukan+Gear+Terbaikmu');
+    background-size: cover;
+    background-position: center;
+    height: 80vh; 
+    color: white;
+}
+
+/* 3. Kustomisasi Tombol (Properti 3 - Transition & Border) */
+.custom-btn {
+    background-color: #800000;
+    border-color: #880000;
+    border-radius: 50px;
+    padding: 10px 30px;
+    transition: all 0.3s ease; 
+}
+
+.custom-btn:hover {
+    background-color: black;
+    border-color: #800000;
+    transform: translateY(-3px); /* Efek naik saat hover */
+    box-shadow: 0 5px 15px rgba(241, 79, 25, 0.991);
+}
+
+/* 4. Styling Card Tim dan Produk (Properti 4 - Box Shadow) */
+.team-card, .product-card {
+    border: none;
+    box-shadow: 0 4px 6px rgba(202, 11, 27, 0.639);    
+    transition: transform 0.3s;
+}
+
+/* 5. Efek Hover pada Card (Properti 5 - Transform) */
+.team-card:hover, .product-card:hover {
+    transform: scale(1.02);
+}
